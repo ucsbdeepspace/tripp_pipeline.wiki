@@ -11,4 +11,5 @@ Change this to read
 diff = ois.optimal_system(image=element.data, refimage=template, method='AdaptiveBramich', poly_degree=2, gridshape=(3, 3))
 ```
 Making the gridshape less than ~2x2 will break things badly by exhausting GPU memory --- I would recommend against this.
+
 3. Run the pipeline as normal. It will still take longer than usual.
