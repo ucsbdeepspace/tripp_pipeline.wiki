@@ -1,1 +1,5 @@
-Welcome to the sdi_pipeline wiki!
+FAQ: Running the Pipeline
+
+`//TODO`
+
+[AdaptiveBramich](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/AdaptiveBramich)
