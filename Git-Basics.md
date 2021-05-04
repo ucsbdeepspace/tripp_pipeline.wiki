@@ -1,0 +1,15 @@
+## Basic Basics
+* `git clone https://github.com/ucsbdeepspace/sdi_pipeline` make a local copy of the pipeline
+* `git pull` (from inside pipeline dir): sync local copy with remote copy
+* `git add </path/to/file>` add changes in file to current commit-tracked changes
+* `git commit` commit all tracked changes as one "unit" of work
+* `git push` sync local commits with remote host
+## Branching
+* `git branch` list all branches
+* `git checkout -b <new name>` make and switch local to a new branch
+* `git merge <branch>` merge <branch> into current branch
+* `git checkout <branch>` switch local directory to <branch>
+## Other useful stuff
+* `git log` print list of commits with hashes
+* `git checkout <hash>` go back in time and switch to a particular hash
+You can make pull requests for branches on the github app.
