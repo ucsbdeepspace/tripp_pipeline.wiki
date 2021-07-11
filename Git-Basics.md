@@ -12,4 +12,5 @@
 ## Other useful stuff
 * `git log` print list of commits with hashes
 * `git checkout <hash>` go back in time and switch to a particular hash
+* `git diff <filename>` look at the changes you've made since the last commit
 You can make pull requests for branches on the github app.
