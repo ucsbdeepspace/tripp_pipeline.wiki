@@ -14,4 +14,5 @@
 * `git checkout <hash>` go back in time and switch to a particular hash
 * `git status` Check which files have been changed on this branch since the last commit
 * `git diff <filename>` look at the changes you've made since the last commit
+* `git stash` put your uncommitted/unstaged changes away in a git provided stash so that you can switch to working on something else
 You can make pull requests for branches on the github app.
