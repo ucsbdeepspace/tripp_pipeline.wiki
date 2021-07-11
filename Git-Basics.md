@@ -9,7 +9,7 @@
 * `git checkout -b <new name>` make and switch local to a new branch
 * `git merge <branch>` merge <branch> into current branch
 * `git checkout <branch>` switch local directory to <branch>
-* `git push --set-upstream origin norm_sources` Creates your local branch in the remote repository
+* `git push --set-upstream origin <branch>` Creates your local branch in the remote repository
 ## Other useful stuff
 * `git log` print list of commits with hashes
 * `git checkout <hash>` go back in time and switch to a particular hash
