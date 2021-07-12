@@ -20,19 +20,11 @@
 You can make pull requests for branches on the github app.
 ## Manually resolving conflict
 Sometimes, when merging, pulling, pushing, or doing any version control, GitHub will not like you committing after applying changes. Here we have an example:
-`<!-- Author: Alexander Shvets (alex@githowto.com) -->
-<html>
-  <head>
-<<<<<<< HEAD
+`<<<<<<< HEAD
     <link type="text/css" rel="stylesheet" media="all" href="style.css" />
 =======
     <!-- no style -->
->>>>>>> master
-  </head>
-  <body>
-    <h1>Hello,World! Life is great!</h1>
-  </body>
-</html>`
+>>>>>>> master`
 The **<<<** indicates the parts of the **original** file that are in conflict
 The **>>>** indicates the **changes you made** that are in conflict with the original file
 The **==** separates the two
