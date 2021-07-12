@@ -15,5 +15,25 @@
 * `git checkout <hash>` go back in time and switch to a particular hash
 * `git status` Check which files have been changed on this branch since the last commit
 * `git diff <filename>` look at the changes you've made since the last commit
-* `git stash` put your uncommitted/unstaged changes away in a git provided stash so that you can switch to working on something else
+* `git stash`/`git stash save` put your uncommitted/unstaged changes away in a git provided stash so that you can switch to working on something else
+* `git stash apply` to apply the changes you stashed. Works in any local branch, no matter where you saved the changes.
 You can make pull requests for branches on the github app.
+## Manually resolving conflict
+Sometimes, when merging, pulling, pushing, or doing any version control, GitHub will not like you committing after applying changes. Here we have an example:
+`<!-- Author: Alexander Shvets (alex@githowto.com) -->
+<html>
+  <head>
+<<<<<<< HEAD
+    <link type="text/css" rel="stylesheet" media="all" href="style.css" />
+=======
+    <!-- no style -->
+>>>>>>> master
+  </head>
+  <body>
+    <h1>Hello,World! Life is great!</h1>
+  </body>
+</html>`
+The **<<<** indicates the parts of the **original** file that are in conflict
+The **>>>** indicates the **changes you made** that are in conflict with the original file
+The **==** separates the two
+To fix this, you will have to manually edit the file so that your changes are included and work. Remove the <<<, ==, and >>> lines after you are done. Then the commit will work.
