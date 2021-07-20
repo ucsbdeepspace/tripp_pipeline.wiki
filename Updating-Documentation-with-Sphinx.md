@@ -1,6 +1,6 @@
 ### [Documentation Page of the Pipeline](https://ucsbdeepspace.github.io/sdi_pipeline/)
 
-This documentation page is created using a python documentation generator named [Sphinx](https://www.sphinx-doc.org/en/master/#). Sphinx generates documentation for functions of a python program primarily by reading the existing comments in the codes. The generated documentation page along with other necessary resources is stored in the directory `docs`. In order to keep the page updated, whenever a significant change is made on the pipeline, make sure the comments are also updated accordingly. Before creating a pull request or making a commit, please follow the following steps to update the documentation page on your branch:
+This documentation page is created using a python documentation generator named [Sphinx](https://www.sphinx-doc.org/en/master/#). Sphinx generates documentation for functions of a python program primarily by reading the existing comments in the codes. The generated documentation page along with other necessary resources is stored in the directory `docs`. In order to keep the page updated, whenever a significant change is made in the pipeline, the comments also need to be updated accordingly. Other than making well-formatted comments, please follow the following steps to update the documentation page on your branch before creating a pull request or making a commit:
 
 1. If you are not using starmaker, make sure you have Sphinx installed. You can install Sphinx by running `pip install -U Sphinx`.
 
