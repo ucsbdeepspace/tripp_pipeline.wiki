@@ -8,7 +8,7 @@ When someone references Header data, what they are usually referring to is the d
 
 How to access the header from python:
 
-`from astropy import fits`
+`from astropy.io import fits`
 
 `file_path = "/path/to/fits/file/"`
 
