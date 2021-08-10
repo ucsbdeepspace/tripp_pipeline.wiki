@@ -21,9 +21,9 @@ When you print the hdul, you will see that it is a list of file objects i.e., th
 This output is your image header. For the other files contained in the HDUL, visit the respective telescope site's website.
 
 ### Pipeline Outputs
-`subtract` - a PRIMARY hdu which refers to the residual image. The residual should look like a gray, uniform background with black dots where there are variable stars. <br>
+`subtract` - a PRIMARY hdu which refers to the residual image. The residual should look like a gray, uniform background with black dots where there are variable stars. <br><br>
 `extract` - a FITSRec table that comes from source extractor python (`sep`). Each index of the table contains all of the data sep finds regarding a single star in the image. By default, the table is named `XRT`. This name can be changed using: <br>
-`extract -w NAME 1` where the 1 refers to the position in the list of hduls <br>
+`extract -w NAME 1` where the 1 refers to the position in the list of hduls <br><br>
 `ref` - a FITSRec table that contains data from querying the external Gaia database. The purpose of the query is to find additional information about the stars in our images, such that we can extrapolate new information from them. Similar to `CAT`, each index in the table refers to all of the information about one object. It is important to note that each index of the tables `CAT` and `REF` refers to the same object, and that the table should be of the same size.
 
 
