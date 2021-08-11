@@ -22,5 +22,7 @@ $ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 For more information, please see the various documentations below.
 
 https://www.tensorflow.org/install/gpu
+
 https://www.tensorflow.org/install/docker
+
 https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker
