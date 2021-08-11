@@ -2,3 +2,9 @@ TensorFlow is an end-to-end open source platform for machine learning. It has a 
 
 ## Docker
 
+To run TensorFlow with GPU support, we use Docker which is the preferred way to do this on Linux (and one of the only ways). While the setup is quite complicated, you can verify Docker is installed and working quite easily using their `hello-world` option:
+
+```
+$ sudo docker run hello-world
+``` 
+Note that docker requires sudo permission by default which we have not adjusted since the use case is currently quite limited. If you do not have permission to use sudo, you will not be able to use TensorFlow under the current configuration.
