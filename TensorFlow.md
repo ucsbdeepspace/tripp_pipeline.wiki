@@ -8,3 +8,19 @@ To run TensorFlow with GPU support, we use Docker which is the preferred way to 
 $ sudo docker run hello-world
 ``` 
 Note that docker requires sudo permission by default which we have not adjusted since the use case is currently quite limited. If you do not have permission to use sudo, you will not be able to use TensorFlow under the current configuration.
+
+##NVIDIA Docker Support
+
+To utilize the GPU, we are spoiled by NVIDIA and only require one tool, which is documented here: 
+To verify that NVIDIA Docker Support is working, run the following: https://github.com/NVIDIA/nvidia-docker
+
+```
+$ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
+```
+
+
+For more information, please see the various documentations below.
+
+https://www.tensorflow.org/install/gpu
+https://www.tensorflow.org/install/docker
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker
