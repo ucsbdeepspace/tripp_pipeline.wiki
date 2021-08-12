@@ -1,7 +1,7 @@
 The easiest way to describe how the pipeline works is with an example. Here's a "standard" run, which aligns, subtracts (combining implicitly), and extracts transient candidates.
 
 ```
-$ sdi read -d /path/to/fits_dir/ align subtract extract write -d /path/to/output
+$ sdi read -d _/path/to/fits_dir/_ align subtract extract write -d _/path/to/output_
 ```
 
 Running `sdi` alone will give you a list of commands that you can chain between `read` and `write` (you can also culminate in `display` rather than `write`, or do both in sequence).
