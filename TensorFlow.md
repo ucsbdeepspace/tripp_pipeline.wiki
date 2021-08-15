@@ -66,3 +66,5 @@ https://www.tensorflow.org/install/gpu
 https://www.tensorflow.org/install/docker
 
 https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker
+
+**Update:** TensorFlow is currently configured for alex only since he installed the necessary software. A globally installed/accessible version will come soon.
