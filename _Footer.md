@@ -1,0 +1,1 @@
+**Update:** TensorFlow is currently configured for alex only since he installed the necessary software. A globally installed/accessible version will come soon.
