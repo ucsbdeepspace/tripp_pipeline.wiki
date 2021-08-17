@@ -15,7 +15,7 @@ To utilize the GPU, we are spoiled by NVIDIA and only require one tool, which is
 To verify that NVIDIA Docker Support is working, run the following: https://github.com/NVIDIA/nvidia-docker
 
 ```
-$ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
+sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 ```
 This should return
 
@@ -44,19 +44,19 @@ This should return
 
 Finally, if Docker and NVIDIA Docker Support are configured correctly, we are ready to run TensorFlow. Start by running: 
 ```
-$ sudo docker run --gpus all -it --rm tensorflow/tensorflow:latest-gpu \
-$   python -c "import tensorflow as tf; print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
+sudo docker run --gpus all -it --rm tensorflow/tensorflow:latest-gpu \
+  python -c "import tensorflow as tf; print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
 ```
 which should return `tf.Tensor(1399.2882, shape=(), dtype=float32)`. Now that you have verified TensorFlow works with GPU support, make sure you understand what the above command does and try your own envoirnment using the below with Jupyter support as well.
 
 Start a TensorFlow envoirnment with:
 ```
-$ sudo docker run -it --rm tensorflow/tensorflow:latest-gpu-jupyter
+sudo docker run -it --rm tensorflow/tensorflow:latest-gpu-jupyter
 ```
 For more options and ways to run TensorFlow via Docker see:
 
 ```
-$ docker run --help
+docker run --help
 ```
 
 For more information, please see the various documentations below.
