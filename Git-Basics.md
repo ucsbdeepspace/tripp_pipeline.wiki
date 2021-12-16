@@ -17,6 +17,7 @@
 * `git diff <filename>` look at the changes you've made since the last commit
 * `git stash`/`git stash save` put your uncommitted/unstaged changes away in a git provided stash so that you can switch to working on something else
 * `git stash apply` to apply the changes you stashed. Works in any local branch, no matter where you saved the changes.
+* `git checkout -- <filename>` to delete ALL of the changes on your branch since the last commit.
 You can make pull requests for branches on the github app.
 ## Manually resolving conflict
 Sometimes, when merging, pulling, pushing, or doing any version control, GitHub will not like you committing after applying changes. Here we have an example:
