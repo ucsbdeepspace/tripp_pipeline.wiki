@@ -9,4 +9,4 @@ Pylint will run automatically when you git push, and it should only successfully
 
 Here is a list of the error messages that will effect how Pylint grades your code: https://pylint.pycqa.org/en/latest/messages/messages_list.html
 
-A useful website for checking pep8 style is [Pep8online](pep8online.com). Copy over your code and it will highlight mistakes.
+A useful website for checking pep8 style is [Pep8online](www.pep8online.com). Copy over your code and it will highlight mistakes.
