@@ -13,3 +13,5 @@ You can check if the expected changes are made on the documentation page by view
 The steps above are the bare minimum you need to update the documentation page. If a new function is created or some major changes need to be done to the documentation page, you will need to know how to properly use Sphinx. For more information on customizing the documentation page with Sphinx, please refer to: [Documentation of Sphinx](https://www.sphinx-doc.org/en/master/contents.html)
 
 A good source for learning the basics of Sphinx: [Sphinx Tutorial](https://sphinx-tutorial.readthedocs.io/)
+
+### [Link to Documentation Page of the Pipeline](https://ucsbdeepspace.github.io/sdi_pipeline/)
