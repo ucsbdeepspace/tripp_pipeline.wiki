@@ -1,3 +1,7 @@
+As of 2022-04-19:
+1. The definitive version of GPU-accelerated OIS is now stored in `/home/nebula/oisgpu`. From any venv, `pip install /home/nebula/oisgpu`.
+2. Steps 2 and 3 are as below, but `import oisgpu` and replace `ois.*` with `oisgpu.*`
+
 How to use the AdaptiveBramich subtraction method, as of 2020-01-07:
 
 1. Run `$ . /home/varun/oistest/bin/activate`. You should see an `(oistest)` before your prompt now. This is sourcing the Python virtual environment that contains our custom, modified version of OIS that includes a GPU-accelerated AdaptiveBramich.
