@@ -1,6 +1,6 @@
 As of 2022-04-19:
 1. The definitive version of GPU-accelerated OIS is now stored in `/home/nebula/oisgpu`. From any venv, `pip install /home/nebula/oisgpu`.
-2. export LD_LIBRARY_PATH=/home/nebula/oisgpu/tools
+2. `export LD_LIBRARY_PATH=/home/nebula/oisgpu/tools`
 3. Steps 2 and 3 are as below, but `import oisgpu` and replace `ois.*` with `oisgpu.*`
 
 How to use the AdaptiveBramich subtraction method, as of 2020-01-07:
