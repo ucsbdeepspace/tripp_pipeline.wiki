@@ -10,6 +10,7 @@
 * `git merge <branch>` merge <branch> into current branch
 * `git checkout <branch>` switch local directory to <branch>
 * `git push --set-upstream origin <branch>` Creates your local branch in the remote repository
+* `git checkout --track <branch_name>` Switches to remote branch not on local machine
 ## Other useful stuff
 * `git log` print list of commits with hashes
 * `git checkout <hash>` go back in time and switch to a particular hash
