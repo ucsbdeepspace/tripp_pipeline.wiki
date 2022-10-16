@@ -7,7 +7,9 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 2. `cd /path/to/working/dir`
 3. `source ./bin/activate`
 4. `pip install --upgrade pip`
-5. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
+5. `pip install numpy`
+6. `pip install setuptool_rust`
+6. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
 6. `pip install --editable ./sdi_pipeline`
 7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
 8. You're good to go!
@@ -19,6 +21,8 @@ python3 -m venv ./venv
 cd ./venv
 source ./bin/activate
 pip install --upgrade pip
+pip install numpy
+pip install setuptools_rust
 git clone https://github.com/ucsbdeepspace/sdi_pipeline
 pip install --editable ./sdi_pipeline
 ```
