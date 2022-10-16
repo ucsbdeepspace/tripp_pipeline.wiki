@@ -1,5 +1,5 @@
 # Getting Started
-[How the Pipeline Works](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Pipeline-Overview)
+## [How the Pipeline Works](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Pipeline-Overview)
 Installing the pipeline
 # SDI Resources
 * Git Basics
