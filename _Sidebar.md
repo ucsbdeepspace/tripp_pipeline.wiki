@@ -13,4 +13,3 @@
 ### [Simulating Images](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Simulating-images-with-SKYMAKER)
 ### [TensorFlow](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/TensorFlow)
 ### [SPHINX](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Updating-Documentation-with-Sphinx)
-* 
