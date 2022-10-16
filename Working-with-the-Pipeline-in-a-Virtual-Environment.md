@@ -1,7 +1,7 @@
 # Creating a VENV
 In order to work on the pipeline, you must now use a virtual environment, which helps you use your own private copy of the pipeline instead of the global one installed on starmaker. Run commands 1-9 to create a venv, and command 3 every time you start working.
 
-`<venv>` is a folder you want to install the pipeline in and work in.
+`<venv>` is the file path to where you want to install the pipeline and work in.
 
 1. `python3 -m venv <venv>`, which should populate the directory with a bunch of files.
 2. `cd <venv>`
