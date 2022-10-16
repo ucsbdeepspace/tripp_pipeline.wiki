@@ -12,7 +12,7 @@ SSH port: `<Do no change, default=22>`
 ### Session Type
 XFCE
 
-#Connecting with SSH
+# Connecting with SSH
 For a more direct connection with a graphical user interface, you can connect via SSH. This connection is useful for file transfering via `spc` or if X2Go is experiencing technical issues. To connect via ssh type:
 ```
 ssh <username>@<computer_name>.deepspace.ucsb.edu
