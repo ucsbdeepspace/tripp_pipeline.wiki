@@ -10,5 +10,7 @@ Mounts our annex hard drive to store large quantities of data.
 `sudo mount /dev/sdb1 /mnt/annex`
 
 Restarting SSH for X2go issues.
-```sudo systemctl restart ssh.service
-sudo systemctl restart sshd.service```
+```
+sudo systemctl restart ssh.service
+sudo systemctl restart sshd.service
+```
