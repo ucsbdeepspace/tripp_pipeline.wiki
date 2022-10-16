@@ -16,11 +16,11 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 Speedrun
 ```
 python3 -m venv ./venv
-cd ./venv \\
-source ./bin/activate \\
-pip install --upgrade pip \\
-git clone https://github.com/ucsbdeepspace/sdi_pipeline \\
-pip install --editable ./sdi_pipeline \\
+cd ./venv
+source ./bin/activate
+pip install --upgrade pip
+git clone https://github.com/ucsbdeepspace/sdi_pipeline
+pip install --editable ./sdi_pipeline
 ```
 
 # Git Commands
