@@ -13,6 +13,16 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 8. You're good to go!
 9. `which sdi` should show you your local copy.
 
+Speedrun
+```
+python3 -m venv ./venv
+cd ./venv \\
+source ./bin/activate \\
+pip install --upgrade pip \\
+git clone https://github.com/ucsbdeepspace/sdi_pipeline \\
+pip install --editable ./sdi_pipeline \\
+```
+
 # Git Commands
 
 After following the approve procedure, you are ready to use git commands to effectively collaborate. Note all of these commands should be ran in your git directory the /path/to/working/dir above.
