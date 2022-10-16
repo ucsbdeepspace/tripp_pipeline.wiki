@@ -6,7 +6,7 @@
 ### [Masking](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Masking)
 ### [Pylint](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Pylint)
 # General Resources
-### [X2Go Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/X2Go-Basics)
+### [X2Go and SSH Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/X2Go-and-SSH-Basics)
 ### [Git Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Git-Basics)
 ### [Fits Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/FITS-basics)
 ### [Admin Linux Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Admin-Linux-Basics)
