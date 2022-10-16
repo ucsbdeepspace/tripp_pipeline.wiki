@@ -9,11 +9,10 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 4. `pip install --upgrade pip`
 5. `pip install numpy`
 6. `pip install setuptools_rust`
-6. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
-6. `pip install --editable ./sdi_pipeline`
-7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
-8. You're good to go!
-9. `which sdi` should show you your local copy.
+7. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
+8. `pip install --editable ./sdi_pipeline`
+9. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
+10. `which sdi` should show now show your local copy, you're good to go!
 
 Speedrun
 ```
