@@ -1,10 +1,10 @@
 # Creating a VENV
 In order to work on the pipeline, you must now use a virtual environment, which helps you use your own private copy of the pipeline instead of the global one installed on starmaker. Run commands 1-9 to create a venv, and command 3 every time you start working.
 
-`working/dir` is a folder you want to install the pipeline in and work in.
+`<venv>` is a folder you want to install the pipeline in and work in.
 
-1. `python3 -m venv /path/to/working/dir`, which should populate the directory with a bunch of files.
-2. `cd /path/to/working/dir`
+1. `python3 -m venv <venv>`, which should populate the directory with a bunch of files.
+2. `cd <venv>`
 3. `source ./bin/activate`
 4. `pip install --upgrade pip`
 5. `pip install numpy`
