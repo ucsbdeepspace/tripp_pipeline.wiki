@@ -12,6 +12,7 @@
 ### [Admin Linux Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Admin-Linux-Basics)
 ### [VIM Basics](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/VIM-Basics)
 # Useful tools
+### [Sam's Astrophysics Coding Tutorial](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Sam's-Astrophysics-Coding-Tutorial)
 ### [Skymaker](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Simulating-images-with-SKYMAKER)
 ### [TensorFlow](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/TensorFlow)
 ### [SPHINX](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Updating-Documentation-with-Sphinx)
