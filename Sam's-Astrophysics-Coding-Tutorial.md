@@ -1,1 +1,1 @@
-This tutorial contains the basics of running astrophysics code in Jupyter Notebook
+This tutorial contains the basics of running astrophysics code in Jupyter Notebook, it can be accessed on the main github: https://github.com/ucsbdeepspace/sdi_pipeline/tree/master/Coding%20Tutorial
