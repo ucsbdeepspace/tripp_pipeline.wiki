@@ -1,6 +1,6 @@
 # Getting Started
 ### [How the Pipeline Works](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Pipeline-Overview)
-### [Installing the pipeline](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Working-with-the-Pipeline-in-a-Virtual-Environment)
+### [Installing/Using the pipeline](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Working-with-the-Pipeline-in-a-Virtual-Environment)
 # SDI Resources 
 ### [Adaptive Bramich](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/AdaptiveBramich)
 ### [Masking](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Masking)
