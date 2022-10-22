@@ -45,3 +45,4 @@ plt.imshow(np.log(image), #We usually take the log of an image to see the varian
 plt.axis('off') #This removes the axes, which aren't really relevant for just viewing an image.
 plt.show()
 ```
+![Tutorial Image](https://i.imgur.com/1fuR5SP.png)
