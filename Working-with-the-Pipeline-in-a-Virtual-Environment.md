@@ -6,9 +6,9 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 1. `python3 -m venv <venv>`, which should populate the directory with a bunch of files.
 2. `cd <venv>`
 3. `source ./bin/activate`
-4. `pip install --upgrade pip`
+4. `pip3 install --upgrade pip`
 5. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
-6. `pip install --editable ./sdi_pipeline`
+6. `pip3 install --editable ./sdi_pipeline`
 7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
 8. `which sdi` should show now show your local copy, you're good to go!
 
@@ -17,9 +17,9 @@ Speedrun
 python3 -m venv ./venv
 cd ./venv
 source ./bin/activate
-pip install --upgrade pip
+pip3 install --upgrade pip
 git clone https://github.com/ucsbdeepspace/sdi_pipeline
-pip install --editable ./sdi_pipeline
+pip3 install --editable ./sdi_pipeline
 ```
 
 # Git Commands
