@@ -4,11 +4,10 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 `<venv>` is the file path to where you want to install the pipeline and work in.
 
 1. `python3 -m venv <venv>`, which should populate the directory with a bunch of files.
-2. `cd <venv>`
-3. `source ./bin/activate`
-4. `pip3 install --upgrade pip`
-5. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
-6. `pip3 install --editable ./sdi_pipeline`
+2. `cd <venv> && source ./bin/activate`
+3. `pip3 install --upgrade pip`
+4. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
+5. `cd ./sdi_pipeline && pip3 install --editable ./sdi_pipeline`
 7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
 8. `which sdi` should show now show your local copy, you're good to go!
 
