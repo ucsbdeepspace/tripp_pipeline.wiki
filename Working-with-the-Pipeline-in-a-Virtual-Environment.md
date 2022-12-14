@@ -7,7 +7,7 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 2. `cd <venv> && source ./bin/activate`
 3. `pip3 install --upgrade pip`
 4. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
-5. `cd ./sdi_pipeline && pip3 install --editable ./sdi_pipeline`
+5. `cd ./sdi_pipeline && pip3 install --editable .`
 7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
 8. `which sdi` should show now show your local copy, you're good to go!
 
