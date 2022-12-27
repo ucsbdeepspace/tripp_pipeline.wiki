@@ -15,8 +15,8 @@ You may have to replace `python3` with `python` and `pip3` with `pip` depending 
 
 Speedrun
 ```
-python3.9 -m venv ./venv
-cd ./venv
+python3.9 -m venv ./sdi
+cd ./sdi
 source ./bin/activate
 pip3 install --upgrade pip
 git clone https://github.com/ucsbdeepspace/sdi_pipeline
