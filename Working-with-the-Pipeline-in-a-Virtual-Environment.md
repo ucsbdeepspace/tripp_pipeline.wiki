@@ -5,7 +5,7 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 
 You may have to replace `python3` with `python` and `pip3` with `pip` depending on how your programs are installed.
 
-1. `python3 -m venv <venv>`, which should populate the directory with a bunch of files.
+1. `python3.9 -m venv <venv>`, which should populate the directory with a bunch of files.
 2. `cd <venv> && source ./bin/activate`
 3. `pip3 install --upgrade pip`
 4. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
@@ -15,7 +15,7 @@ You may have to replace `python3` with `python` and `pip3` with `pip` depending 
 
 Speedrun
 ```
-python3 -m venv ./venv
+python3.9 -m venv ./venv
 cd ./venv
 source ./bin/activate
 pip3 install --upgrade pip
