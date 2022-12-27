@@ -3,7 +3,7 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 
 `<venv>` is the file path to where you want to install the pipeline and work in.
 
-You may have to replace `python3` with `python` and `pip3` with `pip` depending on how your programs are installed.
+You may have to replace `python3.9` with `python` and `pip3` with `pip` depending on how your programs are installed.
 
 1. `python3.9 -m venv <venv>`, which should populate the directory with a bunch of files.
 2. `cd <venv> && source ./bin/activate`
