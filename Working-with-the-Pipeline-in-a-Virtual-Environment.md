@@ -36,6 +36,6 @@ After following the approve procedure, you are ready to use git commands to effe
 Placeholder, this is WIP
 
 ## Pushing changes
-1. Git add <name of file(s) changed>
+1. Git add <path to file(s) changed>
 2. Git commit
 3. Git push
