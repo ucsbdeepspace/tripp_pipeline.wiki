@@ -9,7 +9,8 @@ You may have to replace `python3.9` with `python` and `pip3` with `pip` dependin
 2. `cd <venv> && source ./bin/activate`
 3. `pip3 install --upgrade pip`
 4. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
-5. `cd ./sdi_pipeline && pip3 install --editable .`
+5. `cd ./sdi_pipeline 
+6. pip3 install --editable .`
 7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
 8. `which sdi` should show now show your local copy, you're good to go!
 
