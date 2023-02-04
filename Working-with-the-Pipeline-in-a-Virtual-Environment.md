@@ -10,7 +10,7 @@ You may have to replace `python3.9` with `python` and `pip` with `pip3` dependin
 3. `pip3 install --upgrade pip`
 4. `git clone https://github.com/ucsbdeepspace/sdi_pipeline`
 6. `pip install --editable ./sdi_pipeline`
-7. If you see any errors, run the commands the errors suggest and retry the previous command until things work.
+7. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also try the pyFFTW workaround.
 8. `which sdi` should show now show your local copy, you're good to go!
 
 Speedrun
@@ -39,3 +39,13 @@ Placeholder, this is WIP
 1. Git add <path to file(s) changed>
 2. Git commit
 3. Git push
+
+#PyFFTW Workaround
+
+Due to an issue with sfft, it does not accept pyFFTW version 13.1. To fix this,
+1. `cd <venv>
+4. `git clone https://github.com/thomasvrussell/sfft`
+6. `cd sfft`
+4. `vim setup.py`
+5. `change it`
+6. Retry to install the sdi pipeline
