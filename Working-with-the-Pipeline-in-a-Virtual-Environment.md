@@ -40,10 +40,10 @@ Placeholder, this is WIP
 2. Git commit
 3. Git push
 
-#PyFFTW Workaround
+# PyFFTW Workaround
 
 Due to an issue with sfft, it does not accept pyFFTW version 13.1. To fix this,
-1. `cd <venv>
+1. `cd <venv>`
 4. `git clone https://github.com/thomasvrussell/sfft`
 6. `cd sfft`
 4. `vim setup.py`
