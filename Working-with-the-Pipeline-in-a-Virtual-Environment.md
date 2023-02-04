@@ -47,5 +47,5 @@ Due to an issue with sfft, it does not accept pyFFTW version 13.1. To fix this,
 4. `git clone https://github.com/thomasvrussell/sfft`
 6. `cd sfft`
 4. `vim setup.py`
-5. `change it`
+5. change the Change line 24: pyFFTW 12.0 to pyFFTW 13.0 `pyfftw==0.13.0`
 6. Retry to install the sdi pipeline
