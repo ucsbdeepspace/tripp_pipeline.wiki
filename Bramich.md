@@ -11,7 +11,8 @@ This Branch is still under development and should not be pulled into main, I wil
 
 `cp ./sdi_pipeline/sdi/ois_cp.py ./lib/python3.9/site-packages/ois.py` 
 
-This will replace the regular ois with the 'GPU ois' and you can continue using the pipeline as normal. In the future when we pull into main, this will be done automatically using setup.py. You will need to replace numpy with a slightly older version and install numba as well:
+This will replace the regular ois with the 'GPU ois' and you can continue using the pipeline as normal. In the future when we pull into main, this will be done automatically using setup.py. You will need to replace numpy with a slightly older version(doesn't break anything in the pipeline so we're good) and install numba as well:
+
 `pip install numpy==1.23.5`
 
 `pip install numba==0.53.1`
