@@ -3,6 +3,7 @@
 ### [Installing/Using the pipeline](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Working-with-the-Pipeline-in-a-Virtual-Environment)
 # SDI Resources 
 ### [Adaptive Bramich](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/AdaptiveBramich)
+### [Bramich](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Bramich)
 ### [Masking](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Masking)
 ### [Pylint](https://github.com/ucsbdeepspace/sdi_pipeline/wiki/Pylint)
 # General Resources
