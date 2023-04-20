@@ -9,3 +9,11 @@ As of 2023-04-17:
 4) The Tensordot product is by far what ends up taking the most time; once we accelerate that the pipeline should take less than ~10 seconds per image for Bramich.
 
 This Branch is still under development and should not be pulled into main, I will do so when appropriate. In the meantime if someone would want to play with it; you can download the branch and set it up just like you would any other branch. Just a heads up; this doengrades the numpy version from 1.24.1 to 1.23.5 this doesn't affect the pipeline at all but just felt like I should let everyone know.
+
+As of 2023-04-19:
+
+1) optimized a function in BramichStrategy class that was using for loops to do matrix multiplication, replaced it to just use np.matmult(), in the same for loop they were iterating over a 3D vector and taking the dot product of a 2D slice with another 2D slice. Just replaced this with a single dot product argument that does the same job.
+
+2) Runtime on the original 11x11 kernel is down to ~15 seconds per image. To put it in perspective we started at ~50 seconds without using the GPU or the optimizations. I ran a case with a 27x27 kernel and that uses ~75 seconds per image. Basically a 27x27 kernel allows us to see more detail in subtraction and reduces artifacts. We can sell it as a 'higher def subtraction' that can be used on any detected transients.
+
+3) This is still not complete, will keep working on making it faster; at this point most of the time is being sunk in executing numpy commands so making it any faster will need C++ extensions.
