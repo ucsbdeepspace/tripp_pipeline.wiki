@@ -17,3 +17,7 @@ As of 2023-04-19:
 2) Runtime on the original 11x11 kernel is down to ~15 seconds per image. To put it in perspective we started at ~50 seconds without using the GPU or the optimizations. I ran a case with a 27x27 kernel and that uses ~75 seconds per image. Basically a 27x27 kernel allows us to see more detail in subtraction and reduces artifacts. We can sell it as a 'higher def subtraction' that can be used on any detected transients.
 
 3) This is still not complete, will keep working on making it faster; at this point most of the time is being sunk in executing numpy commands so making it any faster will need C++ extensions.
+
+As of 2023-04-21:
+
+1) shifted the optimized piece of code to GPU and now runtimes are sticking at ~12 seconds/image. Committed the changes to GPU-Bramich branch of code.
