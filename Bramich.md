@@ -20,4 +20,4 @@ As of 2023-04-19:
 
 As of 2023-04-21:
 
-1) shifted the optimized piece of code to GPU and now runtimes are sticking at ~12 seconds/image. Committed the changes to GPU-Bramich branch of code.
+1) shifted the optimized piece of code to GPU using cupy and now runtimes are sticking at ~12 seconds/image. Committed the changes to GPU-Bramich branch of code.
