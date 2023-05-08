@@ -25,3 +25,9 @@ As of 2023-04-21:
 As of 2023-04-28:
 
 1) Streamlined GPU ops to run as much stuff in parallel as possible and got runtime down to ~10 seconds/image. Branch is updated and working with this branch is relatively easy; just checkout the branch and install it; it should just work.
+
+As of 2023-05-8:
+
+1) Added more optimizations to reduce doing the same calculations for each image over and over again, ended up seeing runtime numbers under a second per image.
+
+Will start a pull request soon and add this functionality to the main pipeline
