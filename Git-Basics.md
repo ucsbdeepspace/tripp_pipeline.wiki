@@ -1,5 +1,5 @@
 ## Basic Basics
-* `git clone https://github.com/ucsbdeepspace/sdi_pipeline` make a local copy of the pipeline
+* `git clone https://github.com/ucsbdeepspace/tripp` make a local copy of the pipeline
 * `git pull` (from inside pipeline dir): sync local copy with remote copy
 * `git add </path/to/file>` add changes in file to current commit-tracked changes
 * `git commit` commit all tracked changes as one "unit" of work
