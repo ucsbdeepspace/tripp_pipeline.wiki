@@ -10,8 +10,11 @@ You may have to replace `python3.9` with `python` and `pip` with `pip3` dependin
 3. `pip3 install --upgrade pip`
 4. `git clone https://github.com/ucsbdeepspace/tripp`
 6. `pip install --editable ./tripp`
-7. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also try the pyFFTW workaround.
-8. `which tripp` should show now show your local copy, you're good to go!
+7. `cp ./tripp/tripp/ois.py ./lib/python3.9/site-packages/`
+8. `pip install numba==0.53.1`
+9. `pip install numpy==1.19.5`
+10. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also try the pyFFTW workaround.
+11. `which tripp` should show now show your local copy, you're good to go!
 
 Speedrun
 ```
@@ -21,6 +24,9 @@ source ./bin/activate
 pip3 install --upgrade pip
 git clone https://github.com/ucsbdeepspace/tripp
 pip3 install --editable ./tripp
+cp ./tripp/tripp/ois.py ./lib/python3.9/site-packages/
+pip install numba==0.53.1
+pip install numpy==1.19.5
 ```
 
 # Git Commands
