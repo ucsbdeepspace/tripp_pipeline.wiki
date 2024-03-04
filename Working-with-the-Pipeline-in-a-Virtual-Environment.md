@@ -9,7 +9,7 @@ You may have to replace `python3.9` with `python` and `pip` with `pip3` dependin
 2. `cd <venv>`
 3.  `source ./bin/activate`
 4. `pip3 install --upgrade pip`
-5. `git clone https://github.com/ucsbdeepspace/tripp`
+5. `git clone https://github.com/ucsbdeepspace/tripp_pipeline`
 6. `pip install --editable $VIRTUAL_ENV/tripp_pipeline`
 7. `cp $VIRTUAL_ENV/tripp_pipeline/tripp/ois.py $VIRTUAL_ENV/lib/python3.9/site-packages/`
 10. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also, try the pyFFTW workaround.
@@ -21,9 +21,9 @@ python3.9 -m venv ./tripp
 cd ./tripp
 source ./bin/activate
 pip3 install --upgrade pip
-git clone https://github.com/ucsbdeepspace/tripp
-pip3 install --editable ./tripp
-cp ./tripp/tripp/ois.py ./lib/python3.9/site-packages/
+git clone https://github.com/ucsbdeepspace/tripp_pipeline
+pip3 install --editable ./tripp_pipeline
+cp ./tripp_pipeline/tripp/ois.py ./lib/python3.9/site-packages/
 pip install numba==0.53.1
 pip install numpy==1.19.5
 ```
