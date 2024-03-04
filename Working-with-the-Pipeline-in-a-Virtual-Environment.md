@@ -28,6 +28,13 @@ pip install numba==0.53.1
 pip install numpy==1.19.5
 ```
 
+#Activating a VENV
+To reactivate your VENV after installing, you'll need to repeat steps 2 and 3, namely,
+
+1. `cd <venv>`
+2.  `source ./bin/activate`
+
+
 # Git Commands
 
 After following the approve procedure, you are ready to use git commands to effectively collaborate. Note all of these commands should be ran in your git directory the /path/to/working/dir above.
@@ -36,9 +43,6 @@ After following the approve procedure, you are ready to use git commands to effe
 1. `Git checkout -b <NAME>`, creates a new branch with the given name
 2. `Git branch`, lists the branches available (This can also be used to delete or create branches with some arguments).
 3. `Git checkout <NAME>`, switches to the name given as long as its one of the options from git branch (branches you have)   
-
-## Checkout out remote branches/set-upstream
-Placeholder, this is WIP
 
 ## Pushing changes
 1. `Git add <path to file(s) changed>`
