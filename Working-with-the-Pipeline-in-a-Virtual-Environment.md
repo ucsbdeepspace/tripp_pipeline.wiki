@@ -6,13 +6,13 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 You may have to replace `python3.9` with `python` and `pip` with `pip3` depending on how your programs are installed.
 
 1. `python3.9 -m venv <venv>`, which should populate the directory with a bunch of files.
-2. `cd <venv>`
-3.  `source ./bin/activate`
-4. `pip3 install --upgrade pip`
+2.  `source $VIRTUAL_ENV/bin/activate`
+3. `pip3 install --upgrade pip`
+4. `cd <venv>`
 5. `git clone https://github.com/ucsbdeepspace/tripp`
-6. `pip install --editable ./tripp`
-7. `cp ./tripp_pipeline/tripp/ois.py ./lib/python3.9/site-packages/`
-10. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also try the pyFFTW workaround.
+6. `pip install --editable $VIRTUAL_ENV/tripp_pipeline`
+7. `cp $VIRTUAL_ENV/tripp_pipeline/tripp/ois.py $VIRTUAL_ENV/lib/python3.9/site-packages/`
+10. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also, try the pyFFTW workaround.
 11. `which tripp` should show now show your local copy, you're good to go!
 
 One quick copy and paste:
