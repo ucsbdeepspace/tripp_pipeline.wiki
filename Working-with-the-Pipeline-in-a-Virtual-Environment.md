@@ -6,9 +6,10 @@ In order to work on the pipeline, you must now use a virtual environment, which 
 You may have to replace `python3.9` with `python` and `pip` with `pip3` depending on how your programs are installed.
 
 1. `python3.9 -m venv <venv>`, which should populate the directory with a bunch of files.
-2. `cd <venv> && source ./bin/activate`
-3. `pip3 install --upgrade pip`
-4. `git clone https://github.com/ucsbdeepspace/tripp`
+2. `cd <venv>`
+3.  `source ./bin/activate`
+4. `pip3 install --upgrade pip`
+5. `git clone https://github.com/ucsbdeepspace/tripp`
 6. `pip install --editable ./tripp`
 7. `cp ./tripp/tripp/ois.py ./lib/python3.9/site-packages/`
 8. `pip install numba==0.53.1`
@@ -16,7 +17,7 @@ You may have to replace `python3.9` with `python` and `pip` with `pip3` dependin
 10. If you see any errors, run the commands the errors suggest and retry the previous command until things work. Also try the pyFFTW workaround.
 11. `which tripp` should show now show your local copy, you're good to go!
 
-Speedrun
+One quick copy and paste:
 ```
 python3.9 -m venv ./tripp
 cd ./tripp
